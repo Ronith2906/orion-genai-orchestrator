@@ -1,0 +1,17 @@
+{
+  "name": "orion-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"pnpm --filter @orion/web dev\" \"pnpm --filter @orion/api dev\"",
+    "build": "pnpm --filter @orion/web build",
+    "lint": "echo \"(add lint later)\""
+  },
+  "devDependencies": {
+    "concurrently": "8.2.2"
+  }
+}
+
