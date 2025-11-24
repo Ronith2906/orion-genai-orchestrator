@@ -4,3 +4,5 @@ async def retrieve(query: str, top_k: int = 5) -> list[dict]:
         {"content": f"Relevant doc for {query}", "score": 0.9}
     ]
 
+
+

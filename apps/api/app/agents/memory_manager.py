@@ -10,3 +10,5 @@ class MemoryManager:
         # TODO: implement semantic search
         return self.memory
 
+
+

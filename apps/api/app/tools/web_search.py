@@ -4,3 +4,5 @@ async def web_search(query: str) -> list[dict]:
         {"title": f"Result for {query}", "url": "https://example.com", "snippet": "..."}
     ]
 
+
+
